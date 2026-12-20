@@ -1,0 +1,1 @@
+Sube TODOS los archivos de esta carpeta a un hosting HTTPS (Netlify, Vercel, GitHub Pages). Abre la URL en Chrome Android y toca Instalar app / Agregar a pantalla principal. No funciona abriendo el archivo local file://
